@@ -1,0 +1,10 @@
+{{- /* Pages de la langue courante + pages de la langue par défaut absentes (repli), triées par weight */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $mine := where site.RegularPages "Lang" $lang -}}
+{{- $have := slice -}}
+{{- range $mine }}{{ $have = $have | append .TranslationKey }}{{ end -}}
+{{- $pages := $mine -}}
+{{- range hugo.Sites }}{{ if eq .Language.Lang "en" }}
+  {{- range .RegularPages }}{{ if not (in $have .TranslationKey) }}{{ $pages = $pages | append . }}{{ end }}{{ end -}}
+{{ end }}{{ end -}}
+{{- return ($pages.ByWeight) -}}

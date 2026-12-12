@@ -1,0 +1,3 @@
+{{- $dest := .Destination -}}
+{{- if strings.HasPrefix $dest "/" }}{{ $dest = strings.TrimPrefix "/" $dest | absURL }}{{ end -}}
+<img src="{{ $dest }}" alt="{{ .Text }}" loading="lazy">

@@ -1,0 +1,5 @@
+<ul class="langs">
+{{- range hugo.Sites }}
+  <li><a href="{{ .Home.RelPermalink }}" hreflang="{{ .Language.Lang }}"{{ if eq .Language.Lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .Language.Label }}</a></li>
+{{- end }}
+</ul>

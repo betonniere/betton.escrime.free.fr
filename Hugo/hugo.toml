@@ -1,0 +1,49 @@
+baseURL = "http://betton.escrime.free.fr/fencing-tournament-software/"
+title = "BellePoule"
+defaultContentLanguage = "fr"
+defaultContentLanguageInSubdir = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT"]
+relativeURLs = false
+
+[params]
+  email = "bellepoule.dev@free.fr"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[languages]
+  [languages.fr]
+    label = "Français"
+    contentDir = "content/fr"
+    weight = 1
+    [languages.fr.params]
+      subtitle = "Gestion de compétitions d'escrime"
+      tagline = "Libre et gratuit"
+  [languages.en]
+    label = "English"
+    contentDir = "content/en"
+    weight = 2
+    [languages.en.params]
+      subtitle = "Fencing competition management"
+      tagline = "Free and open source"
+  [languages.es]
+    label = "Español"
+    contentDir = "content/es"
+    weight = 3
+    [languages.es.params]
+      subtitle = "Gestión de competiciones de esgrima"
+      tagline = "Libre y gratuito"
+  [languages.ca]
+    label = "Català"
+    contentDir = "content/ca"
+    weight = 4
+    [languages.ca.params]
+      subtitle = "Gestió de competicions d'esgrima"
+      tagline = "Lliure i gratuït"
+  [languages.va]
+    label = "Valencià"
+    contentDir = "content/va"
+    weight = 5
+    [languages.va.params]
+      subtitle = "Gestió de competicions d'esgrima"
+      tagline = "Lliure i gratuït"

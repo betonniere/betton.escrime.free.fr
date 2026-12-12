@@ -1,0 +1,3 @@
+{{- $dest := .Destination -}}
+{{- if strings.HasPrefix $dest "/" }}{{ $dest = strings.TrimPrefix "/" $dest | absURL }}{{ end -}}
+<a href="{{ $dest | safeURL }}">{{ .Text | safeHTML }}</a>

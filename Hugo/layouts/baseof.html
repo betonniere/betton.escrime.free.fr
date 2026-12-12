@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="{{ site.Params.subtitle }}">
+  <meta name="author" content="Yannick Le Roux">
+  <title>{{ if not .IsHome }}{{ .Title }} – {{ end }}BellePoule</title>
+  <link rel="stylesheet" href="{{ (resources.Get "css/style.css" | minify | fingerprint).RelPermalink }}">
+  <script>try { localStorage.setItem("lang", "{{ site.Language.Lang }}"); } catch (e) {}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="wordmark" href="{{ site.Home.RelPermalink }}"><img class="keep" src="{{ "images/hen-icon.png" | absURL }}" alt=""><span>Belle<b>Poule</b></span></a>
+      {{ partial "langs.html" . }}
+    </div>
+  </header>
+  {{ partial "menu.html" . }}
+  {{ if .IsHome }}{{ partial "hero.html" . }}{{ end }}
+  <div class="wrap content">
+    <aside class="sidebar">{{ partial "sidebar.html" (cond .IsHome (index (partial "book.html" .) 0) .) }}</aside>
+    <main>{{ block "main" . }}{{ end }}</main>
+  </div>
+  <script>
+    document.querySelectorAll("pre").forEach(function (pre) {
+      function copy(text) {
+        if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+        return new Promise(function (resolve, reject) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          ok ? resolve() : reject();
+        });
+      }
+      var wrap = document.createElement("div");
+      wrap.className = "codeblock";
+      pre.parentNode.insertBefore(wrap, pre);
+      wrap.appendChild(pre);
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "copy";
+      btn.textContent = "{{ i18n "copy" }}";
+      btn.addEventListener("click", function () {
+        copy(pre.innerText.trim()).then(function () {
+          btn.textContent = "{{ i18n "copied" }}";
+          setTimeout(function () { btn.textContent = "{{ i18n "copy" }}"; }, 1500);
+        });
+      });
+      wrap.appendChild(btn);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h2>{{ site.Params.subtitle }}</h2>
+      <p>{{ site.Params.tagline }}</p>
+      {{ range partial "book.html" . }}{{ if eq .TranslationKey "download-v5" }}
+      <a class="cta" href="{{ .RelPermalink }}">{{ i18n "download" }} V{{ hugo.Data.release.major }}.{{ hugo.Data.release.minor }}</a>
+      {{ end }}{{ end }}
+    </div>
+    <img src="{{ "images/BellePoule.png" | absURL }}" alt="">
+  </div>
+</section>

@@ -1,0 +1,5 @@
+{{- with .Params.sidebar_images }}{{ range . }}<img src="{{ strings.TrimPrefix "/" . | absURL }}" alt="">{{ end }}{{ end -}}
+{{- with .Params.sidebar_version }}
+  {{- if eq . "v5" }}<h2>V{{ hugo.Data.release.major }}.{{ hugo.Data.release.minor }}</h2>
+  {{- else }}<h2>V6-beta{{ hugo.Data.release.beta }}</h2>{{ end }}
+{{- end }}

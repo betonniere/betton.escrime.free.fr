@@ -1,0 +1,2 @@
+{{- /* La page d'accueil d'une langue affiche son premier article */ -}}
+{{ define "main" }}{{ with index (partial "book.html" .) 0 }}<article>{{ .Content }}</article>{{ end }}{{ end }}

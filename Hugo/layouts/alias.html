@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>BellePoule</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <noscript><meta http-equiv="refresh" content="0; url={{ .Permalink }}"></noscript>
+  <script>
+    (function () {
+      var langs = [{{ range $i, $s := hugo.Sites }}{{ if $i }},{{ end }}"{{ $s.Language.Lang }}"{{ end }}];
+      var base = "{{ site.Home.Permalink }}".replace(/[^\/]+\/$/, "");
+      var lang = null;
+      try { lang = localStorage.getItem("lang"); } catch (e) {}
+      if (langs.indexOf(lang) < 0) {
+        lang = null;
+        var prefs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < prefs.length && !lang; i++) {
+          var code = prefs[i].toLowerCase().split("-")[0];
+          if (langs.indexOf(code) >= 0) lang = code;
+        }
+      }
+      location.replace(lang ? base + lang + "/" : "{{ .Permalink }}");
+    })();
+  </script>
+</head>
+<body></body>
+</html>

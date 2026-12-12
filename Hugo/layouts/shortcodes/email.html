@@ -1,0 +1,9 @@
+{{- /* L'adresse est stockée inversée dans le HTML ; le script la remet dans l'ordre */ -}}
+{{- $rev := delimit (collections.Reverse (split site.Params.email "")) "" -}}
+<span class="email" data-rev="{{ $rev }}">{{ i18n "emailProtected" }}</span>
+<script>
+  document.querySelectorAll('.email').forEach(function (e) {
+    var a = e.dataset.rev.split('').reverse().join('');
+    e.innerHTML = '<a href="mailto:' + a + '">' + a + '</a>';
+  });
+</script>

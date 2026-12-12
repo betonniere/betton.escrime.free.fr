@@ -1,0 +1,6 @@
+{{- $current := .TranslationKey -}}
+<nav class="menu"><div class="wrap"><ul>
+{{- range partial "book.html" . }}
+  <li{{ if eq .TranslationKey $current }} class="active"{{ end }}><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{- end }}
+</ul></div></nav>
