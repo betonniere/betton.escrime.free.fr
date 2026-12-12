@@ -8,7 +8,7 @@ sidebar_version: v5
 
 ------------------------------------------------------------------------
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/langfr-330px-Windows_logo_and_wordmark_-_2021.svg.png)
+[![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/langfr-330px-Windows_logo_and_wordmark_-_2021.svg.png)](http://betton.escrime.free.fr/documents/BellePoule/stable/bellepoule-{{< release major >}}-{{< release minor >}}-win.exe)
 
 #### [Auto instal·lador](http://betton.escrime.free.fr/documents/BellePoule/stable/bellepoule-{{< release major >}}-{{< release minor >}}-win.exe) adequat per a totes les versions de Windows (32/64 bits).
 

@@ -8,7 +8,7 @@ sidebar_version: v6
 
 ------------------------------------------------------------------------
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Windows_logo_-_2012.svg/88px-Windows_logo_-_2012.svg.png)
+[![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Windows_logo_-_2012.svg/88px-Windows_logo_-_2012.svg.png)](http://betton.escrime.free.fr/documents/BellePoule/unstable/bellepoulebeta-6-0-beta{{< release beta >}}-win.exe)
 
 #### [Auto installeur](http://betton.escrime.free.fr/documents/BellePoule/unstable/bellepoulebeta-6-0-beta{{< release beta >}}-win.exe) convenant à toutes les version de Windows (32/64 bits)
 
