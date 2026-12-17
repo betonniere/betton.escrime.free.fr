@@ -1,5 +1,5 @@
 # Valeurs substituées dans les pages via {{< release major >}} etc.
 major: "5"
-minor: "7"
+minor: "8"
 beta: "34"
 ubuntu: "focal (20.04), jammy (22.04)"

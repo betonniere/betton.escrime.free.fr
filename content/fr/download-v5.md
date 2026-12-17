@@ -30,14 +30,3 @@ A chaque mise à jour :
 sudo apt-get update
 sudo apt-get install bellepoule
 ```
-
-------------------------------------------------------------------------
-
-![](http://betton.escrime.free.fr/documents/BellePoule/escrimeinfo/012018/1.gif)
-
-![](http://betton.escrime.free.fr/documents/BellePoule/escrimeinfo/012018/2.gif)
-
-![](http://betton.escrime.free.fr/documents/BellePoule/escrimeinfo/012018/3.gif)
-
-![](http://betton.escrime.free.fr/documents/BellePoule/escrimeinfo/012018/4.gif)
-

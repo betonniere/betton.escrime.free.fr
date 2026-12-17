@@ -119,3 +119,5 @@ main article img[src*="wikimedia"] { height: 48px; width: auto; vertical-align: 
 .codeblock .copy { position: absolute; top: .4rem; right: .4rem; padding: .15rem .55rem; font-size: .75rem; color: #e8eaed; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); border-radius: 5px; cursor: pointer; opacity: .6; }
 .codeblock:hover .copy, .codeblock .copy:focus { opacity: 1; }
 .codeblock pre { padding-top: 2.1rem; }
+
+main article .duo img { display: inline-block; width: 250px; max-width: 48%; vertical-align: top; margin-right: .5rem; }
