@@ -15,14 +15,8 @@ sidebar_images:
 
 ------------------------------------------------------------------------
 
-<div class="duo">
-
-![pool](/images/pages/home/poule.png)
-![tableau](/images/pages/home/tableau.png)
-
-</div>
-
-![tableau](/images/pages/home/marshaller1.gif)
-![tableau](/images/pages/home/marshaller2.gif)
-![tableau](/images/pages/home/marshaller3.gif)
-![tableau](/images/pages/home/marshaller4.gif)
+- **BellePoule** : le cœur du système, il organise toute la compétition, de l'inscription au classement final.
+- **BellePoule 2D** : le planificateur qui répartit les matches sur les pistes et les assigne aux arbitres.
+- **SmartPoule** : l'application d'arbitrage pour smartphone Android et iOS.
+- **PouleRepeater** : un afficheur de matches pour piste, avec scores, chrono et tireurs.
+- **PouleCast** : l'application web qui montre au public les compétitions en cours.

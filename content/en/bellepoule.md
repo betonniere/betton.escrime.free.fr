@@ -15,14 +15,8 @@ sidebar_images:
 
 ------------------------------------------------------------------------
 
-<div class="duo">
-
-![pool](/images/pages/home/poule.png)
-![tableau](/images/pages/home/tableau.png)
-
-</div>
-
-![tableau](/images/pages/home/marshaller1.gif)
-![tableau](/images/pages/home/marshaller2.gif)
-![tableau](/images/pages/home/marshaller3.gif)
-![tableau](/images/pages/home/marshaller4.gif)
+- **BellePoule**: the heart of the system, it runs the whole competition from registration to the final ranking.
+- **BellePoule 2D**: the planner that spreads matches across the strips and assigns them to referees.
+- **SmartPoule**: the refereeing app for Android and iOS smartphones.
+- **PouleRepeater**: a match display for the strip, with scores, timer and fencers.
+- **PouleCast**: the web app that shows the public the competitions in progress.
