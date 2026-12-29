@@ -30,3 +30,12 @@ A chaque mise à jour :
 sudo apt-get update
 sudo apt-get install bellepoule
 ```
+
+------------------------------------------------------------------------
+
+<a href="http://betton.escrime.free.fr/documents/BellePoule/stable/bellepoule-4-53-1-osx.zip"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/120px-Apple_logo_black.svg.png" alt="macOS" style="height:60px;vertical-align:bottom"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/MacOS_wordmark.svg/330px-MacOS_wordmark.svg.png" alt="" style="height:48px;vertical-align:bottom"></a>
+
+> macOS ne suit pas le même rythme de livraison que les autres systèmes : la version disponible est la **V4**.
+
+1. Installer au préalable [XQuartz](https://www.xquartz.org/).
+2. Télécharger [BellePoule V4 pour macOS](http://betton.escrime.free.fr/documents/BellePoule/stable/bellepoule-4-53-1-osx.zip).
