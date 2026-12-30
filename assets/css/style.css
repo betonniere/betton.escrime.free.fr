@@ -45,6 +45,10 @@ img { max-width: 100%; height: auto; }
 .wordmark { display: inline-flex; align-items: center; gap: .6rem; }
 .wordmark img { height: 40px; width: 40px; }
 .wordmark b { color: var(--accent); }
+ul:has(> li > strong > .name) { list-style: none; padding: 0; display: grid; grid-template-columns: max-content 1fr; column-gap: 1rem; row-gap: .5rem; }
+ul:has(> li > strong > .name) > li { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: baseline; margin: 0; }
+.name { background: color-mix(in srgb, var(--accent) 22%, transparent); color: inherit; padding: .05em .4em; border-radius: .25em; }
+.name .poule { color: var(--accent-strong); }
 
 .langs, .menu ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem; margin: 0; padding: 0; }
 .langs a { display: block; padding: .2rem .6rem; border-radius: 999px; color: #c4cad2; text-decoration: none; font-size: .85rem; }
