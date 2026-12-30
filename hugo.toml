@@ -2,7 +2,8 @@ baseURL = "http://betton.escrime.free.fr/fencing-tournament-software/"
 title = "BellePoule"
 defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = true
-disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT"]
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
 relativeURLs = false
 
 [params]
